@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Management - Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<ul class="navbar">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="index.html#events">Events</a></li>
+    <li><a href="booking.html">Book Now</a></li>
+    <li><a href="testimonials.html">Testimonials</a></li>
+</ul>
+
+<div class="page-header">
+    <h1>Book Your Event</h1>
+    <p>Fill in the details below and our team will contact you with a custom proposal.</p>
+</div>
+
+<div class="booking-form">
+    <form>
+
+        <fieldset>
+            <legend>Contact Details</legend>
+            <label>Name:
+                <input type="text" name="name">
+            </label>
+            <label>Email:
+                <input type="email" name="email">
+            </label>
+            <label>Phone:
+                <input type="text" name="phone">
+            </label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Event Information</legend>
+            <label>Event Type:
+                <select name="event-type">
+                    <option value="wedding">Wedding</option>
+                    <option value="corporate">Corporate Event</option>
+                    <option value="concert">Concert</option>
+                    <option value="party">Private Party</option>
+                </select>
+            </label>
+
+            <label>City:
+                <input type="text" name="city">
+            </label>
+
+            <label>Expected Guests:
+                <input type="text" name="guests">
+            </label>
+
+            <label>Preferred Date:
+                <input type="text" name="date" placeholder="e.g. 10 March 2026">
+            </label>
+
+            <p><b>Package Preference:</b></p>
+            <label>
+                <input type="radio" name="package" value="standard"> Standard
+            </label>
+            <label>
+                <input type="radio" name="package" value="premium"> Premium
+            </label>
+            <label>
+                <input type="radio" name="package" value="luxury"> Luxury
+            </label>
+
+            <p><b>Services Required:</b></p>
+            <label><input type="checkbox" name="services" value="decor"> Decor & Theme</label>
+            <label><input type="checkbox" name="services" value="catering"> Catering</label>
+            <label><input type="checkbox" name="services" value="music"> Music / DJ</label>
+            <label><input type="checkbox" name="services" value="photo"> Photography & Video</label>
+
+            <label>Additional Notes:
+                <textarea name="notes" rows="4" cols="40"></textarea>
+            </label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Budget Range</legend>
+            <p>Select an approximate budget range for planning:</p>
+            <label><input type="radio" name="budget" value="below5"> Below ₹5,00,000</label>
+            <label><input type="radio" name="budget" value="5to10"> ₹5,00,000 – ₹10,00,000</label>
+            <label><input type="radio" name="budget" value="above10"> Above ₹10,00,000</label>
+        </fieldset>
+
+        <div class="form-buttons">
+            <input type="submit" value="Submit Booking" class="btn-primary">
+            <input type="reset" value="Reset Form" class="btn-secondary">
+        </div>
+
+    </form>
+</div>
+
+<div class="tips-list">
+    <h2>Tips for a Smooth Booking</h2>
+    <ol>
+        <li>Confirm approximate guest count before booking.</li>
+        <li>Decide your city and preferred dates.</li>
+        <li>Choose a budget range and must-have services.</li>
+        <li>Share any special themes or ideas in the notes.</li>
+    </ol>
+</div>
+
+<p class="footer-text">Need help? Call us at +91-99999-00000</p>
+
+</body>
+</html>

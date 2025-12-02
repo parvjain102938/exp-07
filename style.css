@@ -1,0 +1,313 @@
+/* BASIC PAGE STYLES */
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f2f4f7;
+    color: #333333;
+}
+
+/* NAVBAR */
+.navbar {
+    list-style-type: none;
+    margin: 0;
+    padding: 10px;
+    background-color: #0f3557;
+    text-align: center;
+}
+
+.navbar li {
+    display: inline;
+    margin: 0 15px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* HERO SECTION (HOME PAGE) */
+.hero {
+    background-color: #123a63;
+    color: white;
+    text-align: center;
+    padding: 60px 20px 50px 20px;
+}
+
+.hero-title {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.hero-subtitle {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* UIVERSE-LIKE BUTTON */
+.uiverse-btn {
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    background: linear-gradient(135deg, #0f8557, #14b97d);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 5px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+}
+
+.uiverse-btn.secondary {
+    background: white;
+    color: #0f8557;
+    border: 1px solid #0f8557;
+}
+
+.uiverse-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+    opacity: 0.95;
+}
+
+/* SECTION HEADINGS + TEXT */
+.section-title {
+    color: #0f3557;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.section-text {
+    text-align: center;
+    margin: 0 10px 10px 10px;
+}
+
+/* GENERIC BOX FOR CONTENT */
+.section-box {
+    width: 90%;
+    max-width: 800px;
+    margin: 10px auto 25px auto;
+    background-color: white;
+    padding: 15px 20px;
+    border-radius: 8px;
+    border: 1px solid #cccccc;
+}
+
+/* BULLET LIST */
+.bullet-list {
+    margin: 0;
+    padding-left: 18px;
+}
+
+/* EVENT CARDS GRID */
+.event-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    width: 90%;
+    margin: 15px auto 25px auto;
+}
+
+.event-card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    border: 1px solid #dddddd;
+    text-align: center;
+}
+
+.event-img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.event-meta {
+    font-size: 13px;
+    color: #777777;
+}
+
+/* EVENT TABLE */
+.event-table {
+    width: 90%;
+    margin: 10px auto 30px auto;
+    background-color: white;
+    border-collapse: collapse;
+}
+
+.event-table th {
+    background-color: #d9e2ec;
+}
+
+.event-table th,
+.event-table td {
+    text-align: left;
+}
+
+/* CTA STRIP */
+.cta-strip {
+    width: 90%;
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+    background-color: #0f3557;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* PAGE HEADER (OTHER PAGES) */
+.page-header {
+    text-align: center;
+    padding: 30px 15px 10px 15px;
+}
+
+.page-header h1 {
+    color: #0f3557;
+}
+
+/* BOOKING FORM */
+.booking-form {
+    width: 90%;
+    max-width: 600px;
+    margin: 0 auto 25px auto;
+    background-color: white;
+    padding: 18px;
+    border-radius: 8px;
+    border: 1px solid #cccccc;
+}
+
+.booking-form fieldset {
+    border-radius: 6px;
+    border: 1px solid #cccccc;
+    margin-bottom: 15px;
+    padding: 10px 12px;
+}
+
+.booking-form legend {
+    font-weight: bold;
+    color: #0f3557;
+}
+
+.booking-form label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.booking-form input[type="text"],
+.booking-form input[type="email"],
+.booking-form select,
+.booking-form textarea {
+    width: 100%;
+    padding: 6px;
+    margin-top: 4px;
+    border-radius: 4px;
+    border: 1px solid #cccccc;
+    font-weight: normal;
+}
+
+.booking-form input[type="radio"],
+.booking-form input[type="checkbox"] {
+    margin-right: 4px;
+}
+
+.form-buttons {
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* SIMPLE FORM BUTTONS */
+.btn-primary {
+    padding: 8px 16px;
+    background-color: #0f8557;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-secondary {
+    padding: 8px 16px;
+    background-color: white;
+    color: #0f3557;
+    border: 1px solid #0f3557;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* TIPS LIST */
+.tips-list {
+    width: 90%;
+    max-width: 600px;
+    margin: 0 auto 25px auto;
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #cccccc;
+}
+
+/* TESTIMONIAL GRID */
+.testimonial-grid {
+    width: 90%;
+    max-width: 900px;
+    margin: 15px auto 25px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.testimonial-card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    border: 1px solid #dddddd;
+}
+
+.quote {
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.client-name {
+    font-weight: bold;
+    color: #0f3557;
+    margin-bottom: 2px;
+}
+
+.client-meta {
+    font-size: 12px;
+    color: #777777;
+}
+
+/* FOOTER TEXT */
+.footer-text {
+    text-align: center;
+    background-color: #0f3557;
+    color: white;
+    padding: 10px;
+    margin: 0;
+    font-size: 13px;
+}
+
+/* SMALL RESPONSIVE TWEAKS */
+@media (max-width: 768px) {
+    .navbar li {
+        display: block;
+        margin: 5px 0;
+    }
+
+    .hero-title {
+        font-size: 34px;
+    }
+
+    .hero-subtitle {
+        font-size: 16px;
+    }
+}
